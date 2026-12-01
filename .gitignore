@@ -1,0 +1,8 @@
+# Local AI tooling and configuration
+.auxly/
+.cursor/
+.cursorrules
+.vscode/
+
+# Maven build output
+target/
